@@ -1,0 +1,169 @@
+/* Общие стили для заголовков */
+h1, h2, h3, h4, h5 {
+    text-align: center;
+}
+
+h1 {
+    text-transform: uppercase;
+    margin-top: 60px;
+    font-size: 20px;
+}
+
+h3 {
+    margin-top: 50px;
+    font-size: 29px;
+}
+
+/* Стили для таблиц */
+table { 
+    margin: 0 auto;
+    text-align: center;
+}
+
+.main_table {
+    display: inline-block; 
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    max-width: 1200px;
+}
+
+.main_table_td {
+    vertical-align: middle; 
+    text-align: center; 
+    border: 0px solid aliceblue;
+    padding: 20px;
+}
+
+.content-table, .image-table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.image-table td {
+    padding: 10px;
+}
+
+/* Контейнер */
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Стили для body */
+body {
+    background-color: #c4c4c4;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #000000;
+    background: url("https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Стили для изображений */
+img {
+    border: 1px solid rgb(255, 255, 255);
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Специальный текст с эффектом */
+.text {
+    text-transform: uppercase;
+    font-family: verdana;
+    font-size: 2em;
+    font-weight: 650;
+    color: #ffffff;
+    text-shadow: 
+        1px 1px 1px #919191,
+        1px 2px 1px #919191,
+        1px 3px 1px #919191,
+        1px 4px 1px #919191,
+        1px 5px 1px #919191,
+        1px 6px 1px #919191,
+        1px 7px 1px #919191,
+        1px 8px 1px #919191,
+        1px 9px 1px #919191,
+        1px 10px 1px #919191,
+        1px 18px 6px rgba(255, 255, 255, 0.4),
+        1px 22px 10px rgba(165, 51, 6, 0.836),
+        1px 25px 35px rgb(255, 60, 0),
+        1px 30px 60px rgba(214, 176, 6, 0.904);
+    display: inline-block;
+}
+
+/* Стили для параграфов */
+p {
+    text-align: center;
+    font-size: 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* Галерея автомобилей */
+.car-gallery {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.car-gallery img {
+    margin: 20px auto;
+    display: block;
+    border: 2px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-width: 100%;
+    height: auto;
+}
+
+.car-gallery p {
+    margin-top: -10px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Стили для iframe */
+iframe {
+    max-width: 100%;
+    margin: 20px auto;
+    display: block;
+    border: 2px solid #333;
+    border-radius: 10px;
+}
+
+/* Медиа-запросы для мобильных устройств */
+@media (max-width: 768px) {
+    iframe {
+        width: 100%;
+        height: auto;
+        min-height: 300px;
+    }
+    
+    .image-table td {
+        display: block;
+        width: 100%;
+    }
+    
+    .image-table img {
+        width: 100% !important;
+        height: auto !important;
+        margin: 10px 0;
+    }
+    
+    p {
+        width: 95%;
+        font-size: 16px;
+    }
+    
+    h3 {
+        font-size: 24px;
+    }
+}
